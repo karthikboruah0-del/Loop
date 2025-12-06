@@ -1,0 +1,7 @@
+{
+  "name": "Loop - Privacy First Messaging",
+  "description": "A secure, anonymous messaging app where users connect via unique codes. Features AI assistance, file sharing, and group chats without phone numbers.",
+  "requestFramePermissions": [
+    "microphone"
+  ]
+}
